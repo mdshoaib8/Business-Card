@@ -1,3 +1,6 @@
+import phoneLogo from "../assets/images/phone-icon.png"
+import emailLogo from "../assets/images/mail-icon.png"
+
 const Contact = (props) => {
     return (
 
@@ -9,14 +12,14 @@ const Contact = (props) => {
             <h3>{props.name}</h3>
             <div className="info-group">
                 <img
-                    src="src/assets/images/phone-icon.png"
+                    src={phoneLogo}
                     alt="phone icon"
                 />
                 <p>{props.phone}</p>
             </div>
             <div className="info-group">
                 <img
-                    src="src/assets/images/mail-icon.png"
+                    src={emailLogo}
                     alt="mail icon"
                 />
                 <p>{props.email}</p>
